@@ -11,7 +11,7 @@
 
 <!-- BADGES TÁTICAS DE CONTATO & PROJETOS -->
 <p align="center">
-  <a href="https://ais-pre-22smnqyltcerwjv4tnbq4c-98527099169.us-west1.run.app" target="_blank">
+  <a href="https://renan-os-portfolio.web.app/" target="_blank">
     <img src="https://img.shields.io/badge/⚡_DEMO_RENAN_OS-000000?style=for-the-badge&logo=google-cloud&logoColor=F59E0B&labelColor=0d1117" alt="Boot RenanOS" />
   </a>
   <a href="https://linkedin.com/in/renan-emanoel-5237273b7" target="_blank">
@@ -26,7 +26,7 @@
 </p>
 
 <!-- TERMINAL HACKER COM TYPING ANIMADO -->
-<a href="https://ais-pre-22smnqyltcerwjv4tnbq4c-98527099169.us-west1.run.app" target="_blank">
+<a href="https://renan-os-portfolio.web.app/" target="_blank">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2600&pause=900&color=F59E0B&center=true&vCenter=true&multiline=false&width=750&lines=%3E_INITIALIZING_RENAN_OS_KERNEL_v2.8...;%3E_OPERATIVE%3A_RENAN_EMANOEL_%5B%40Mello7z%5D;%3E_ROLE%3A_CREATIVE_FRONTEND_ARCHITECT_%26_FULL_STACK;%3E_STACK%3A_REACT_19_%E2%80%A2_TYPESCRIPT_%E2%80%A2_TAILWIND_v4_%E2%80%A2_FIREBASE;%3E_SYSTEM_STATUS%3A_ALL_SERVICES_ONLINE_%5BCLICK_TO_LAUNCH%5D" alt="Live Typing" />
 </a>
 
@@ -95,7 +95,7 @@ Meu foco está em unir **design visual de nível artístico** (estética cyberpu
 ```
 
 <p align="center">
-  <a href="https://ais-pre-22smnqyltcerwjv4tnbq4c-98527099169.us-west1.run.app" target="_blank">
+  <a href="https://renan-os-portfolio.web.app/" target="_blank">
     <img src="https://img.shields.io/badge/EXECUTAR_LIVE_DEMO-F59E0B?style=for-the-badge&logo=google-cloud&logoColor=black" alt="Live Demo" />
   </a>
   &nbsp;&nbsp;&nbsp;
@@ -120,11 +120,11 @@ Meu foco está em unir **design visual de nível artístico** (estética cyberpu
 
 | Módulo / Game | Arquitetura | Status | Link Direto |
 | :--- | :--- | :---: | :--- |
-| 🐍 **Cyber Snake** | `Canvas API • High-Score State` | ![Live](https://img.shields.io/badge/ONLINE-00FF66?style=flat-square) | [▶️ Jogar Cyber Snake ↗](https://ais-pre-22smnqyltcerwjv4tnbq4c-98527099169.us-west1.run.app) |
-| ⌨️ **Typing Speed Matrix** | `WPM Counter • Real-Time Stream` | ![Live](https://img.shields.io/badge/ONLINE-00FF66?style=flat-square) | [▶️ Testar Velocidade WPM ↗](https://ais-pre-22smnqyltcerwjv4tnbq4c-98527099169.us-west1.run.app) |
-| 🧠 **Memory Node Hack** | `Algoritmo de Sequência • Sound FX` | ![Live](https://img.shields.io/badge/ONLINE-00FF66?style=flat-square) | [▶️ Desafiar Memória ↗](https://ais-pre-22smnqyltcerwjv4tnbq4c-98527099169.us-west1.run.app) |
-| 📻 **Lofi Synthwave Player** | `Web Audio API • Procedural Synth` | ![Live](https://img.shields.io/badge/ONLINE-00FF66?style=flat-square) | [▶️ Ouvir Sintetizador ↗](https://ais-pre-22smnqyltcerwjv4tnbq4c-98527099169.us-west1.run.app) |
-| 📡 **Sinal Direct (Firestore)** | `Firebase Cloud • Realtime DB` | ![Live](https://img.shields.io/badge/SYNCED-F59E0B?style=flat-square) | [▶️ Enviar Mensagem Criptografada ↗](https://ais-pre-22smnqyltcerwjv4tnbq4c-98527099169.us-west1.run.app) |
+| 🐍 **Cyber Snake** | `Canvas API • High-Score State` | ![Live](https://img.shields.io/badge/ONLINE-00FF66?style=flat-square) | [▶️ Jogar Cyber Snake ↗](https://renan-os-portfolio.web.app/) |
+| ⌨️ **Typing Speed Matrix** | `WPM Counter • Real-Time Stream` | ![Live](https://img.shields.io/badge/ONLINE-00FF66?style=flat-square) | [▶️ Testar Velocidade WPM ↗](https://renan-os-portfolio.web.app/) |
+| 🧠 **Memory Node Hack** | `Algoritmo de Sequência • Sound FX` | ![Live](https://img.shields.io/badge/ONLINE-00FF66?style=flat-square) | [▶️ Desafiar Memória ↗](https://renan-os-portfolio.web.app/) |
+| 📻 **Lofi Synthwave Player** | `Web Audio API • Procedural Synth` | ![Live](https://img.shields.io/badge/ONLINE-00FF66?style=flat-square) | [▶️ Ouvir Sintetizador ↗](https://renan-os-portfolio.web.app/) |
+| 📡 **Sinal Direct (Firestore)** | `Firebase Cloud • Realtime DB` | ![Live](https://img.shields.io/badge/SYNCED-F59E0B?style=flat-square) | [▶️ Enviar Mensagem Criptografada ↗](https://renan-os-portfolio.web.app/) |
 
 </div>
 
